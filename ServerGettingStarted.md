@@ -12,9 +12,11 @@ If you installed RStudio using a package manager binary (e.g. a Debian package o
 
 To manually stop, start, and restart the server you use the following commands:
 
+```bash
 sudo rstudio-server stop
 sudo rstudio-server start
 sudo rstudio-server restart
+```
 
 ### Changing Network Address and Port
 
