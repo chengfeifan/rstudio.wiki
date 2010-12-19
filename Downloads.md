@@ -1,6 +1,6 @@
 ### RStudio Desktop
 
-RStudio Desktop runs locally on your desktop alongside the version of R you already have installed (R version 2.10 or higher is supported)
+RStudio Desktop runs locally on your desktop alongside the version of R you already have installed (R version 2.10 or higher is supported).
 
 * [[RStudio Desktop 0.9 for Windows (32/64-bit)|https://github.com/downloads/rstudio/rstudio/RStudio-0.9.0.exe]] *(NOTE: Be sure to rename the downloded file so it's extension is .exe)*
 * [[RStudio Desktop 0.9 for Mac OSX (32/64-bit)|https://github.com/downloads/rstudio/rstudio/RStudio-0.9.0.dmg]]
