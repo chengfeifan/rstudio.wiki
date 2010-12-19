@@ -1,17 +1,9 @@
 
-[[RStudio Downloads|Downloads]]
+### Articles
 
-#### RStudio Desktop
+* [[RStudio Downloads|Downloads]]
 
-* [[RStudio Desktop 0.9 for Windows (32/64-bit)|https://github.com/downloads/rstudio/rstudio/RStudio-0.9.0.exe]] *(NOTE: Be sure to rename the downloded file so it's extension is .exe)*
-* [[RStudio Desktop 0.9 for Mac OSX (32/64-bit)|https://github.com/downloads/rstudio/rstudio/RStudio-0.9.0.dmg]]
-* [[RStudio Desktop 0.9 for Ubuntu (64-bit)|https://github.com/downloads/rstudio/rstudio/rstudio-0.9.0-amd64.deb]]
-* [[RStudio Desktop 0.9 for Ubuntu (32-bit)|https://github.com/downloads/rstudio/rstudio/rstudio-0.9.0-i386.deb]]
-
-#### RStudio Server
-
-* [[RStudio Server 0.9 for Ubuntu (64-bit)|https://github.com/downloads/rstudio/rstudio/rstudio-server-0.9.0-amd64.deb]]
-* [[RStudio Server 0.9 for Ubuntu (32-bit)|https://github.com/downloads/rstudio/rstudio/rstudio-server-0.9.0-i386.deb]]
+* [[Configuring and Managing RStudio Server|ServerConfiguration]]
 
 
 
