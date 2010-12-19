@@ -4,7 +4,11 @@
 
 ### Accessing the Server
 
-By default RStudio runs on port 8787 and accepts connections from all remote clients. After installation you should therefore be able to navigate a web browser to *http://<machine-ip>:8787* to access the server. RStudio will prompt for a username and password, and will authenticate the user by checking the system username and password database. Note that user credentails are encrypted using RSA as they travel over the network.
+By default RStudio runs on port 8787 and accepts connections from all remote clients. After installation you should therefore be able to navigate a web browser to the following address to access the server:
+
+*http://<machine-ip>:8787*
+
+RStudio will prompt for a username and password, and will authenticate the user by checking the system username and password database. Note that user credentails are encrypted using RSA as they travel over the network.
 
 ### Stopping and Starting the Server
 
@@ -28,8 +32,9 @@ www-port=80
 
 By default RStudio binds to addresss 0.0.0.0 (accepting connections from any remote IP). You can modify this behavior using the www-address entry. For example:
 
+```cfg
 www-address=127.0.0.1
-
+```
 Note that after editing the /etc/rstudio/rserver.conf file you should always attempt to restart the server to validate that your configuration entries were valid. If they aren't valid then an appropriate error message will be printed.
 
 ### Setting User Limits
@@ -38,7 +43,9 @@ There are a number of /etc/rstudio/rserver.conf settings which place limits on w
 
 To limit the users who can login to RStudio to the members of a specific group, you use the auth-required-user-group setting. For example:
 
+```cfg
 auth-required-user-group=rstudio_users
+```
 
 You can also limit the total memory, stack size, and number of simultaneous child processes for users using settings like the following:
 
