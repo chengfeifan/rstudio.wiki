@@ -4,7 +4,7 @@
 
 ### Accessing the Server
 
-By default RStudio runs on port 8787 and accepts connections from all remote clients. After installation you should therefore be able to navigate a web browser to http://<machine-ip>:8787 to access the server. RStudio will prompt for a username and password, and will authenticate the user by checking the system username and password database. Note that user credentails are encrypted using RSA as they travel over the network.
+By default RStudio runs on port 8787 and accepts connections from all remote clients. After installation you should therefore be able to navigate a web browser to *http://<machine-ip>:8787* to access the server. RStudio will prompt for a username and password, and will authenticate the user by checking the system username and password database. Note that user credentails are encrypted using RSA as they travel over the network.
 
 ### Stopping and Starting the Server
 
@@ -22,7 +22,9 @@ sudo rstudio-server restart
 
 After initial installation RStudio accepts connections on port 8787. If you wish to change to another port you should create an /etc/rstudio/rserver.conf file (if one doesn't already exist) and add a www-port entry corresponding to the port you want RStudio to listen on. For example:
 
+```cfg
 www-port=80
+```
 
 By default RStudio binds to addresss 0.0.0.0 (accepting connections from any remote IP). You can modify this behavior using the www-address entry. For example:
 
