@@ -1,4 +1,4 @@
-[[Download RStudio Binaries]|Downloads]
+[RStudio Downloads|Downloads]
 
 #### RStudio Desktop
 
