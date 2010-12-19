@@ -26,7 +26,7 @@ sudo rstudio-server restart
 
 ### Changing Network Address and Port
 
-After initial installation RStudio accepts connections on port 8787. If you wish to change to another port you should create an /etc/rstudio/rserver.conf file (if one doesn't already exist) and add a www-port entry corresponding to the port you want RStudio to listen on. For example:
+After initial installation RStudio accepts connections on port 8787. If you wish to change to another port you should create an **/etc/rstudio/rserver.conf** file (if one doesn't already exist) and add a www-port entry corresponding to the port you want RStudio to listen on. For example:
 
 ```cfg
 www-port=80
@@ -37,11 +37,11 @@ By default RStudio binds to addresss 0.0.0.0 (accepting connections from any rem
 ```cfg
 www-address=127.0.0.1
 ```
-Note that after editing the /etc/rstudio/rserver.conf file you should always attempt to restart the server to validate that your configuration entries were valid. If they aren't valid then an appropriate error message will be printed.
+Note that after editing the **/etc/rstudio/rserver.conf** file you should always attempt to restart the server to validate that your configuration entries were valid. If they aren't valid then an appropriate error message will be printed.
 
 ### Setting User Limits
 
-There are a number of /etc/rstudio/rserver.conf settings which place limits on which users can access RStudio and the amount of resources they can consume. This file does not exist by default so if you wish to specify any of the settings below you should create the file. 
+There are a number of settings which place limits on which users can access RStudio and the amount of resources they can consume. This file does not exist by default so if you wish to specify any of the settings below you should create the file. 
 
 To limit the users who can login to RStudio to the members of a specific group, you use the auth-required-user-group setting. For example:
 
@@ -59,7 +59,7 @@ rsession-process-limit=100
 
 ### Configuring R Session Behavior
 
-There is a separate configuration file (/etc/rstudio/rsession.conf) that enables you to control various aspects of remote R sessions. These are especially useful if you have a large number of potentijal users and want to make sure that resources are balanced appropriately.
+There is a separate **/etc/rstudio/rsession.conf** configuration file that enables you to control various aspects of remote R sessions. These are especially useful if you have a large number of potentijal users and want to make sure that resources are balanced appropriately.
 
 By default if a user hasn't issued a command for 2 hours RStudio will suspend that user's R session to disk so they are no longer consuming server resources (the next time the user attempts to access the server their session will be restored). You can change the timeout (including disabling it by specifying a value of 0) using the session-timeout-minutes setting. For example:
 
