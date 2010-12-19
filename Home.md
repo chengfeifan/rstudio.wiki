@@ -1,4 +1,6 @@
 
+[RStudio Binaries]
+
 #### RStudio Desktop
 
 * [[RStudio Desktop 0.9 for Windows (32/64-bit)|https://github.com/downloads/rstudio/rstudio/RStudio-0.9.0.exe]] *(NOTE: Be sure to rename the downloded file so it's extension is .exe)*
