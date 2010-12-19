@@ -6,7 +6,9 @@
 
 By default RStudio runs on port 8787 and accepts connections from all remote clients. After installation you should therefore be able to navigate a web browser to the following address to access the server:
 
-*http://<machine-ip>:8787*
+```bash
+http://<machine-ip>:8787
+```
 
 RStudio will prompt for a username and password, and will authenticate the user by checking the system username and password database. Note that user credentails are encrypted using RSA as they travel over the network.
 
@@ -49,9 +51,11 @@ auth-required-user-group=rstudio_users
 
 You can also limit the total memory, stack size, and number of simultaneous child processes for users using settings like the following:
 
+```cfg
 rsession-memory-limit-mb=4000
 rsession-stack-limit-mb=10
 rsession-process-limit=100
+```
 
 ### Configuring R Session Behavior
 
@@ -59,19 +63,27 @@ There is a separate configuration file (/etc/rstudio/rsession.conf) that enables
 
 By default if a user hasn't issued a command for 2 hours RStudio will suspend that user's R session to disk so they are no longer consuming server resources (the next time the user attempts to access the server their session will be restored). You can change the timeout (including disabling it by specifying a value of 0) using the session-timeout-minutes setting. For example:
 
+```cfg
 session-timeout-minutes=30
+```
 
 You can limit the size of file uploads using the limit-file-upload-size-mb settings. For example:
 
+```cfg
 limit-file-upload-size-mb=100
+```
 
 If you are using the XFS filesystem and you have disk quotas enabled you can have RStudio notify the user when they are close to their soft and/or hard quota by specifying the limit-xfs-disk-quota settings. For example:
 
+```cfg
 limit-xfs-disk-quota=1
+```
 
 Finally, you can set the default CRAN repository for the server using the r-cran-repos setting. For example:
 
+```cfg
 r-cran-repos=http://cran.case.edu/
+```
 
 ### Managing Active Sessions
 
