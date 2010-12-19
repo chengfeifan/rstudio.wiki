@@ -91,20 +91,28 @@ Thre are a number of  administrative commands which allow you to see what sessio
 
 To list all currently active sessions:
 
+```bash
 sudo rstudio-server active-sessions
+```
 
 To suspend an individual session:
 
-sudo rstudio-server suspend-session <pid>
+```bash
+sudo rstudio-server suspend-session *<pid>*
+```
 
 To suspend all running sessions:
 
+```bash
 sudo rstudio-server suspend-all
+```
 
 The suspend commands also have a "force" variation which will send an interrupt to to the session to request the termination of any running R command:
 
-sudo rstudio-server force-suspend-session <pid>
+```bash
+sudo rstudio-server force-suspend-session *<pid>*
 sudo rstudio-server force-suspend-all
+```
 
 The force-suspend-all command should be issued immediately prior to any reboot so as to preserve the data and state of active R sessions accross the restart.
 
@@ -112,11 +120,14 @@ The force-suspend-all command should be issued immediately prior to any reboot s
 
 If you need to perform system maintenance and want user's to receive a friendly message indicating the server is offline you can issue the following command:
 
+```bash
 sudo rstudio-server offline
-
+```
 When the server is once again available you should issue this command:
 
+```bash
 sudo rstudio-server online
+```
 
 ### Upgrading RStudio Server
 
