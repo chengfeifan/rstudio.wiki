@@ -1,4 +1,5 @@
-[RStudio Downloads|Downloads]
+
+[[RStudio Downloads|Downloads]]
 
 #### RStudio Desktop
 
