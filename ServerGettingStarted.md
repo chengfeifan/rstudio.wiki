@@ -84,7 +84,7 @@ Finally, you can set the default CRAN repository for the server using the r-cran
 ```cfg
 r-cran-repos=http://cran.case.edu/
 ```
-Note again that the above settings should be specified in the **/etc/rstudio/rsession.conf** file (rather than the previously described rserver.conf file).
+Note again that the above settings should be specified in the **/etc/rstudio/rsession.conf** file (rather than the aforementioned rserver.conf file).
 
 
 ### Managing Active Sessions
