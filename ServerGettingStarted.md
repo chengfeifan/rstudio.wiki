@@ -100,7 +100,7 @@ sudo rstudio-server active-sessions
 To suspend an individual session:
 
 ```bash
-sudo rstudio-server suspend-session *<pid>*
+sudo rstudio-server suspend-session <pid>
 ```
 
 To suspend all running sessions:
@@ -112,7 +112,7 @@ sudo rstudio-server suspend-all
 The suspend commands also have a "force" variation which will send an interrupt to to the session to request the termination of any running R command:
 
 ```bash
-sudo rstudio-server force-suspend-session *<pid>*
+sudo rstudio-server force-suspend-session <pid>
 sudo rstudio-server force-suspend-all
 ```
 
