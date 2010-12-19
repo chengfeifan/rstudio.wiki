@@ -24,7 +24,7 @@ sudo rstudio-server start
 sudo rstudio-server restart
 ```
 
-### Changing Network Address and Port
+### Changing Network Port and Address
 
 After initial installation RStudio accepts connections on port 8787. If you wish to change to another port you should create an **/etc/rstudio/rserver.conf** file (if one doesn't already exist) and add a www-port entry corresponding to the port you want RStudio to listen on. For example:
 
