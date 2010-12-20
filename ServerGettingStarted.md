@@ -6,7 +6,7 @@ A debian package for RStudio Server is available for Ubuntu (version 10.04 or hi
 sudo dpkg -i rstudio-server-0.9.0-amd64.deb 
 ```
 
-To install on other systems you should download the [[source distribution|https://github.com/rstudio/rstudio/tarball/master]] and then follow the directions for configuring and building the server included within the INSTALL file.
+To install on other systems you should download the [[source distribution|https://github.com/rstudio/rstudio/tarball/master]] and then follow the directions for configuring and building the server included within the [[INSTALL|https://github.com/rstudio/rstudio/blob/master/INSTALL]] file.
 
 ### Accessing the Server
 
