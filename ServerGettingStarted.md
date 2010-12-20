@@ -1,6 +1,12 @@
 ### Installing the Server
 
+A debian package for RStudio Server is available for Ubuntu (version 10.04 or higher). You can download the package [[here|Downloads]]. 
 
+To install the 64-bit server package use the following command:
+
+```bash
+sudo dpkg -i rstudio-server-0.8 
+```
 
 ### Accessing the Server
 
