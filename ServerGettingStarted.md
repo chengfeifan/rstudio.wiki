@@ -126,7 +126,7 @@ The force-suspend-all command should be issued immediately prior to any reboot s
 
 ### Taking the Server Offline
 
-If you need to perform system maintenance and want user's to receive a friendly message indicating the server is offline you can issue the following command:
+If you need to perform system maintenance and want users to receive a friendly message indicating the server is offline you can issue the following command:
 
 ```bash
 sudo rstudio-server offline
