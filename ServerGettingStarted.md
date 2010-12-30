@@ -73,13 +73,13 @@ By default if a user hasn't issued a command for 2 hours RStudio will suspend th
 session-timeout-minutes=30
 ```
 
-You can limit the size of file uploads using the limit-file-upload-size-mb settings. For example:
+You can limit the size of file uploads using the limit-file-upload-size-mb setting. For example:
 
 ```cfg
 limit-file-upload-size-mb=100
 ```
 
-If you are using the XFS filesystem and you have disk quotas enabled you can have RStudio notify the user when they are close to their soft and/or hard quota by specifying the limit-xfs-disk-quota settings. For example:
+If you are using the XFS filesystem and you have disk quotas enabled you can have RStudio notify the user when they are close to their soft and/or hard quota by specifying the limit-xfs-disk-quota setting. For example:
 
 ```cfg
 limit-xfs-disk-quota=1
