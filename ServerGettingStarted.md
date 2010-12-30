@@ -65,7 +65,7 @@ rsession-process-limit=100
 
 ### Configuring R Session Behavior
 
-There is a separate **/etc/rstudio/rsession.conf** configuration file that enables you to control various aspects of remote R sessions. These are especially useful if you have a large number of potentijal users and want to make sure that resources are balanced appropriately.
+There is a separate **/etc/rstudio/rsession.conf** configuration file that enables you to control various aspects of remote R sessions. These are especially useful if you have a large number of potential users and want to make sure that resources are balanced appropriately.
 
 By default if a user hasn't issued a command for 2 hours RStudio will suspend that user's R session to disk so they are no longer consuming server resources (the next time the user attempts to access the server their session will be restored). You can change the timeout (including disabling it by specifying a value of 0) using the session-timeout-minutes setting. For example:
 
