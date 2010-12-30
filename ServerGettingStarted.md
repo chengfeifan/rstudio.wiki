@@ -95,7 +95,7 @@ Note again that the above settings should be specified in the **/etc/rstudio/rse
 
 ### Managing Active Sessions
 
-Thre are a number of  administrative commands which allow you to see what sessions are active and request suspension of running sessions (note that session data is not lost during a suspend).
+There are a number of administrative commands which allow you to see what sessions are active and request suspension of running sessions (note that session data is not lost during a suspend).
 
 To list all currently active sessions:
 
