@@ -78,5 +78,26 @@ You should switch to this directory and then execute:
 
 ## Additional Dependencies (Windows)
 
+### Installing Qt
+
+Qt installation involves both the Qt SDK and MinGW compiler as well as version Qt 4.8.3 of the Qt Framework. First, install the QtSDK from this URL:
+
+[https://s3.amazonaws.com/rstudio-buildtools/QtSdk-online-win-x86-v1_2_1.exe](https://s3.amazonaws.com/rstudio-buildtools/QtSdk-online-win-x86-v1_2_1.exe)
+
+Note that Mingw 4.4 and the MinGW version of Qt are not installed by default so you need to perform a custom installation. The user-interface for selecting the MinGW version of Qt looks like this:
+
+![qtmingw1](http://rstudioblog.files.wordpress.com/2013/05/qtmingw1.png)
+
+The user interface for specifying the installation of the Mingw 4.4 compiler looks like this:
+
+![qtmingw2](http://rstudioblog.files.wordpress.com/2013/05/qtmingw2.png)
+
+- Under Development Tools, select the MinGW variant of the Qt
+framework (the last of the variants listed)
+- Under Miscellaneous, specify that Mingw4.4 be installed
+
+RStudio is built against version 4.8.3 of the Qt Framework, which you can install from here:
+
+[Qt Framework 4.8.3](http://download.qt-project.org/official_releases/qt/4.8/4.8.3/qt-win-opensource-4.8.3-mingw.exe)
 
 
