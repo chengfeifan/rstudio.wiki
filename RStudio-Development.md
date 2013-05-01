@@ -16,7 +16,7 @@ If you have push access then you can clone using:
 git clone git@github.com:rstudio/rstudio.git
 ```
 
-## Prequisites
+## Prerequisites
 
 ### Dependencies
 
@@ -24,9 +24,26 @@ RStudio has a number of dependencies including CMake, Qt, Boost, and a variety o
 
 ### C/C++ Tools
 
+We strongly recommend the use of Qt Creator as a C/C++ IDE for RStudio development. It works well on all three target platforms, has very good support for CMake based projects, and has a deep set of features for productive C/C++ development.
+
+On Windows, Qt Creator is installed automatically as part of installing dependencies. You can download Linux and Mac versions of Qt Creator here: [http://qt-project.org/downloads#qt-creator](http://qt-project.org/downloads#qt-creator)
+
+To create a Qt Creator project for working with RStudio:
+
+1. Choose **File -> Open File or Project...**
+2. Open the following CMake file: `rstudio/src/cpp/CMakeLists.txt`
+
+You may also want to change the tab and indentation preferences to match the project standard of using 3 spaces for indentation.
+
+
+
+
+
+
+
+
 
 
 
 ### Java Tools
-
 
