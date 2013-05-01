@@ -22,27 +22,41 @@ git clone git@github.com:rstudio/rstudio.git
 
 On all platforms you need to install a version of R to target development against. RStudio is compatible with R version 2.11.1 or later. You can download the latest version of R here [http://cran.rstudio.com/](http://cran.rstudio.com/). To install older versions of R for your platform see the following links:
 
-#### Linux (Source)
+**Linux (Source)**
 
 - [Current version](http://cran.rstudio.com/)
 - [Older versions](http://cran.rstudio.com/src/base/R-2/)
 - [Development versions](http://cran.rstudio.com/Software/R/)
 
-#### Mac OS X
+**Mac OS X**
 
 - [Current version](http://cran.rstudio.com/bin/macosx/)
 - [Older versions](http://cran.rstudio.com/bin/macosx/old/)
 - [Development versions](http://http://r.research.att.com/)
 
-#### Windows
+**Windows**
 
 - [Current version](http://cran.rstudio.com/bin/windows/base/)
 - [Older versions](http://cran.rstudio.com/bin/windows/base/old/)
 - [Development version (patched)](http://cran.rstudio.com/bin/windows/base/rpatched.html)
 - [Development version](http://cran.rstudio.com/bin/windows/base/rdevel.html)
 
-### Linux
+### Additional Dependencies (Linux)
 
+On Linux all dependencies can be installed installed using the scripts in:
 
+```text
+rstudio/
+  dependencies/
+    linux/
+```
+
+There is a separate script for systems with debian, yum, or zypper based package management. For example, to install dependencies for debian systems:
+
+```text
+./install-dependencies-debian
+``` 
+
+### Additional Dependencies (Mac OS X)
 
 
