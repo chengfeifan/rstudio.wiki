@@ -104,7 +104,7 @@ RStudio is built against version 4.8.3 of the Qt Framework, which you can instal
 
 You should install the latest version of CMake from here: [CMake Download](http://www.cmake.org/cmake/resources/software.html)
 
-Note that you should choose the "Add to system path" option during the installation.
+**NOTE**: You should choose the "Add to system path" option during the installation.
 
 ### Java Tools
 
