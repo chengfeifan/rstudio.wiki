@@ -1,33 +1,27 @@
-## Installing Dependencies
-
-### Overview
-
-This document describes installing the required dependencies for RStudio development on Linux, Mac OS X, and Windows.
-
-### Installing R
+## Installing R
 
 On all platforms you need to install a version of R to target development against. RStudio is compatible with R version 2.11.1 or later. You can download the latest version of R here [http://cran.rstudio.com/](http://cran.rstudio.com/). To install older versions of R for your platform see the following links:
 
-**Linux (Source)**
+### Linux (Source)
 
 - [Current version](http://cran.rstudio.com/)
 - [Older versions](http://cran.rstudio.com/src/base/R-2/)
 - [Development versions](http://cran.rstudio.com/Software/R/)
 
-**Mac OS X**
+### Mac OS X
 
 - [Current version](http://cran.rstudio.com/bin/macosx/)
 - [Older versions](http://cran.rstudio.com/bin/macosx/old/)
 - [Development versions](http://http://r.research.att.com/)
 
-**Windows**
+### Windows
 
 - [Current version](http://cran.rstudio.com/bin/windows/base/)
 - [Older versions](http://cran.rstudio.com/bin/windows/base/old/)
 - [Development version (patched)](http://cran.rstudio.com/bin/windows/base/rpatched.html)
 - [Development version](http://cran.rstudio.com/bin/windows/base/rdevel.html)
 
-### Additional Dependencies (Linux)
+## Additional Dependencies (Linux)
 
 On Linux all dependencies can be installed installed using the scripts in:
 
@@ -43,9 +37,9 @@ There is a separate script for systems with debian, yum, or zypper based package
 ./install-dependencies-debian
 ```
 
-### Additional Dependencies (Mac OS X)
+## Additional Dependencies (Mac OS X)
 
-#### C/C++ Tools
+### C/C++ Tools
 
 The C/C++ development tools required RStudio development can be obtained by installing the Command Line Tools for XCode. You can do this one of two ways. Either:
 
@@ -57,7 +51,7 @@ Or alternatively (for a smaller download size):
 1. Register as an Apple Developer (free) here: [https://developer.apple.com/programs/register/](https://developer.apple.com/programs/register/)
 2. Download the Command Line Tools for XCode appropriate for the version of OS X you are running from here: [https://developer.apple.com/downloads/](https://developer.apple.com/downloads/)
 
-#### Other Dependencies
+### Other Dependencies
 
 You should install both Qt Creator and the Qt 4.8 framework. These can be downloaded here:
 
@@ -82,6 +76,5 @@ You should switch to this directory and then execute:
 ./install-dependencies-osx
 ```
 
-####
 
 
