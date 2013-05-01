@@ -1,6 +1,6 @@
 ## Installing R
 
-On all platforms you need to install a version of R to target development against. RStudio is compatible with R version 2.11.1 or later. You can download the latest version of R here [http://cran.rstudio.com/](http://cran.rstudio.com/). To install older versions of R for your platform see the following links:
+On all platforms you need to install a version of R to target development against (RStudio is compatible with R version 2.11.1 or later). The following are links to the installers for current, older, and development versions of R for all supported platforms.
 
 ### Linux (Source)
 
