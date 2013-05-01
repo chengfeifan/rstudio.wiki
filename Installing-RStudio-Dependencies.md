@@ -98,13 +98,57 @@ framework (the last of the variants listed)
 
 ### Qt Framework
 
-RStudio is built against version 4.8.3 of the Qt Framework, which you can install from here:
-
-[Qt Framework 4.8.3](http://download.qt-project.org/official_releases/qt/4.8/4.8.3/qt-win-opensource-4.8.3-mingw.exe)
+RStudio is built against version 4.8.3 of the Qt Framework, which you can install from here: [Qt Framework 4.8.3](http://download.qt-project.org/official_releases/qt/4.8/4.8.3/qt-win-opensource-4.8.3-mingw.exe)
 
 ### CMake
 
-You should install the latest version of CMake from here:
+You should install the latest version of CMake from here: [CMake Download](http://www.cmake.org/cmake/resources/software.html)
 
-- [CMake Download](http://www.cmake.org/cmake/resources/software.html)
+Note that you should choose the "Add to system path" option during the installation.
+
+### Java Tools
+
+In order to build the RStudio client GWT code, you need a JDK as well as the Ant build tool. You can install these tools from the following URLs:
+
+- [http://www.oracle.com/technetwork/java/javase/downloads/index.html](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+- [http://code.google.com/p/winant](http://code.google.com/p/winant)
+
+### Installer Tools
+
+If you want to build RStudio installers for Windows, you should also install the Nullsoft Installer System (NSIS) from here: [http://nsis.sourceforge.net](http://nsis.sourceforge.net)
+
+### Other Dependencies
+
+You can install the remaining dependencies (including the Boost C++ libraries) using the script at:
+
+```text
+rstudio
+   dependencies
+      windows
+```
+
+You should switch to this directory and then execute:
+
+```text
+install-dependencies.cmd
+```
+
+### Updating the System Path
+
+Building RStudio requires that the CMake, Qt, and MingGW executables be 
+accessible via the system path (note that CMake should already be accessible
+via the CMake installer if the "Add to system path" option was chosen during
+installation). For Qt and MinGW you should ensure that the following 
+additional directories are available on the path:
+
+```text
+C:\QtSDK\mingw\bin
+C:\Qt\4.8.3\bin
+```
+
+Finally, you should also ensure that your R installation's bin directory is on the system path. For example:
+
+```text
+C:\Program Files\R\R-2.15.1\bin\i386
+```
 
