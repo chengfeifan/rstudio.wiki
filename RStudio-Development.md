@@ -30,20 +30,24 @@ On Windows, Qt Creator is installed automatically as part of installing dependen
 
 To create a Qt Creator project for working with RStudio:
 
-1. Choose **File -> Open File or Project...**
-2. Open the following CMake file: `rstudio/src/cpp/CMakeLists.txt`
+1. Invoke the **File -> Open File or Project...** menu
+2. Choose the following CMake file: `rstudio/src/cpp/CMakeLists.txt`
 
 You may also want to change the tab and indentation preferences to match the project standard of using 3 spaces for indentation.
 
-
-
-
-
-
-
-
-
-
-
 ### Java Tools
+
+RStudio uses Google Web Toolkit for development of the Javascript client. This code can be found at:
+
+```text
+rstudio
+   src
+      gwt
+```
+
+The `gwt` directory includes project files for both Eclipse and IntelliJ. If you are using Eclipse then two additional steps are highly recommended:
+
+(1) Install the [Google Web Toolkit Eclipse Plugin](https://developers.google.com/eclipse/docs/getting_started)
+(2) Go to **Preferences -> Google -> Web Toolkit** and add the appropriate version of GWT located at `rstudio/src/gwt/lib/gwt`.
+
 
