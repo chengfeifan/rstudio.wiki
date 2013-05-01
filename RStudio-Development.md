@@ -16,7 +16,17 @@ If you have push access then you can clone using:
 git clone git@github.com:rstudio/rstudio.git
 ```
 
-## Installing Dependencies
+## Prequisites
 
-The [[Installing RStudio Dependencies]] article provides detailed instructions for installing dependencies on each platform.
+### Dependencies
+
+RStudio has a number of dependencies including CMake, Qt, Boost, and a variety of other libraries. You can install all of these dependencies by following the instructions in the [[Installing RStudio Dependencies]] article.
+
+### C/C++ Tools
+
+
+
+
+### Java Tools
+
 
