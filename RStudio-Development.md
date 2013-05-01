@@ -76,7 +76,28 @@ The Qt Creator Build Settings for these changes look like this:
 
 ### GWT 
 
-There are several ways to build the RStudio client depending on what you are working on. To do incremental client development (tweak and reload the browser to see changes) you should run 
+To do incremental client development (tweak and reload the browser to see changes) you should run the following from the `rstudio/src/gwt` directory:
+
+```text
+ant superdevmode
+```
+
+You can then make incremental changes to Java code and reload/recompile them in the browser using the **Ctrl+Shift+F5** keyboard shortcut in RStudio (use **Cmd** rather than **Ctrl** on the Mac).
+
+### Desktop Development
+
+If you are working on new features that work across the desktop and server versions of RStudio then the workflow described above is ideal. If you are doing desktop development (either on Windows or for desktop-only functionality) then things work a bit differently. To build the GWT code for the desktop you use:
+
+```
+ant desktop
+```
+
+You also need to run the desktop application from within the build tree. To do this switch to the main CMake build directory (the one where rserver-dev is run from as described above) and run this command (it's distinct for each platform):
+
+- Linux: `desktop/rstudio`
+- Mac OS X: `desktop/RStudio.app/Contents/MacOS/RStudio`
+- Windows: `desktop\rstudio.exe`
+
 
 
 
