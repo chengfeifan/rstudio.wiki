@@ -19,7 +19,7 @@ On all platforms you need to install a version of R to target development agains
 - [Current version](http://cran.rstudio.com/bin/windows/base/)
 - [Older versions](http://cran.rstudio.com/bin/windows/base/old/)
 - [Development version (patched)](http://cran.rstudio.com/bin/windows/base/rpatched.html)
-- [Development version](http://cran.rstudio.com/bin/windows/base/rdevel.html)
+- [Development version (future)](http://cran.rstudio.com/bin/windows/base/rdevel.html)
 
 ## Additional Dependencies (Linux)
 
