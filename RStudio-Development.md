@@ -18,5 +18,5 @@ git clone git@github.com:rstudio/rstudio.git
 
 ## Installing Dependencies
 
-The [Installing RStudio Dependencies] article provides detailed instructions for installing dependencies on each platform.
+The [[Installing RStudio Dependencies]] article provides detailed instructions for installing dependencies on each platform.
 
