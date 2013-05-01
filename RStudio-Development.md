@@ -52,8 +52,31 @@ The `gwt` directory includes project files for both Eclipse and IntelliJ. If you
 
 ## Development Workflow
 
+Linux or Mac OS X are strongly recommended for feature development since they support an incremental development model (described below) whereas on Windows you need to do a rebuild and/or relaunch for each iteration. 
 
+### C/C++ 
 
+To run a local server on Linux or Mac OS X you execute a script within the CMake build directory. For example:
+
+```
+cd rstudio/src/cpp-build
+./rserver-dev
+```
+
+This runs an RStudio server on http://localhost:8787. 
+
+There are two additional tweaks to the configuration within Qt Creator that will yield faster builds and more convenient turnarounds on changes:
+
+1. Add -j4 to the make command line (to use 4 cores for building)
+2. Add a post build command to force suspension of any running rsession processes
+
+The Qt Creator Build Settings for these changes look like this:
+
+![Build Settings](http://rstudioblog.files.wordpress.com/2013/05/buildsettings.png)
+
+### GWT 
+
+There are several ways to build the RStudio client depending on what you are working on. To do incremental client development (tweak and reload the browser to see changes) you should run 
 
 
 
