@@ -78,9 +78,9 @@ You should switch to this directory and then execute:
 
 ## Additional Dependencies (Windows)
 
-### Installing Qt
+### Qt SDK
 
-Qt installation involves both the Qt SDK and MinGW compiler as well as version Qt 4.8.3 of the Qt Framework. First, install the QtSDK from this URL:
+You should install the QtSDK from this URL:
 
 [https://s3.amazonaws.com/rstudio-buildtools/QtSdk-online-win-x86-v1_2_1.exe](https://s3.amazonaws.com/rstudio-buildtools/QtSdk-online-win-x86-v1_2_1.exe)
 
@@ -96,8 +96,15 @@ The user interface for specifying the installation of the Mingw 4.4 compiler loo
 framework (the last of the variants listed)
 - Under Miscellaneous, specify that Mingw4.4 be installed
 
+### Qt Framework
+
 RStudio is built against version 4.8.3 of the Qt Framework, which you can install from here:
 
 [Qt Framework 4.8.3](http://download.qt-project.org/official_releases/qt/4.8/4.8.3/qt-win-opensource-4.8.3-mingw.exe)
 
+### CMake
+
+You should install the latest version of CMake from here:
+
+- [CMake Download](http://www.cmake.org/cmake/resources/software.html)
 
