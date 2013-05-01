@@ -59,4 +59,43 @@ There is a separate script for systems with debian, yum, or zypper based package
 
 ### Additional Dependencies (Mac OS X)
 
+#### C/C++ Tools
+
+The C/C++ development tools required RStudio development can be obtained by installing the Command Line Tools for XCode. You can do this one of two ways. Either:
+
+1. Download and install XCode from the Mac AppStore: [http://itunes.apple.com/us/app/xcode/id497799835?mt=12](http://itunes.apple.com/us/app/xcode/id497799835?mt=12)
+2. Within XCode go to **Preferences : Downloads** and install the Command Line Tools
+
+Or alternatively (for a smaller download size):
+
+1. Register as an Apple Developer (free) here: [https://developer.apple.com/programs/register/](https://developer.apple.com/programs/register/)
+2. Download the Command Line Tools for XCode appropriate for the version of OS X you are running from here: [https://developer.apple.com/downloads/](https://developer.apple.com/downloads/)
+
+#### Other Dependencies
+
+You should install both Qt Creator and the Qt 4.8 framework. These can be downloaded here:
+
+- [Qt Creator 2.7](http://download.qt-project.org/official_releases/qtcreator/2.7/2.7.0/qt-creator-mac-opensource-2.7.0.dmg)
+- [Qt Framework 4.8.0](http://download.qt-project.org/official_releases/qt/4.8/4.8.0/qt-mac-opensource-4.8.0.dmg)
+
+You should install the latest version of CMake from here:
+
+- [CMake Download](http://www.cmake.org/cmake/resources/software.html)
+
+Finally, you can install the remaining dependencies (including the Boost C++ libraries) using the script at:
+
+```text
+rstudio
+   dependencies
+      osx
+```
+
+You should switch to this directory and then execute:
+
+```text
+./install-dependencies-osx
+```
+
+
+
 
