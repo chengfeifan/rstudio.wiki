@@ -84,6 +84,20 @@ ant superdevmode
 
 You can then make incremental changes to Java code and reload/recompile them in the browser using the **Ctrl+Shift+F5** keyboard shortcut in RStudio (use **Cmd** rather than **Ctrl** on the Mac).
 
+When running in SuperDevMode and using the Chrome browser, it's possible to set debug breakpoints and step through the GWT Java code rather than the generated JavaScript using source mapping. SuperDevMode emits source maps by default, but you need to turn on source map debugging in Chrome to pick them up. Do this (it's one-time setup):
+
+1. Open the Chrome dev tools (F12)
+2. Click the gear icon in the bottom right 
+3. Under **Sources** check *Enable source maps*
+4. Close the preferences and reload RStudio 
+
+To debug the Java source once you've done the above:
+
+1. Browse to RStudio and open the Chrome dev tools
+2. Click the Sources tab and open the navigator (small triangle on the upper left)
+3. Scroll to the bottom of the source list--you'll find the entire Java source tree there 
+4. Open a Java file and set breakpoints as usual 
+
 ### Desktop Development
 
 If you are working on new features that work across the desktop and server versions of RStudio then the workflow described above is ideal. If you are doing desktop development (either on Windows or for desktop-only functionality) then things work a bit differently. To build the GWT code for the desktop you use:
