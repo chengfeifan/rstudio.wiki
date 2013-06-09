@@ -145,7 +145,7 @@ additional directories are available on the path:
 
 ```text
 C:\QtSDK\mingw\bin
-C:\Qt\4.8.3\bin
+C:\Qt\\4.8.3\bin
 ```
 
 Finally, you should also ensure that your R installation's bin directory is on the system path. For example:
