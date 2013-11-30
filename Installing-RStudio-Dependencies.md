@@ -53,11 +53,6 @@ Or alternatively (for a smaller download size):
 
 ### Other Dependencies
 
-You should install both Qt Creator and the Qt 4.8 framework. These can be downloaded here:
-
-- [Qt Creator 2.7](http://download.qt-project.org/official_releases/qtcreator/2.7/2.7.0/qt-creator-mac-opensource-2.7.0.dmg)
-- [Qt Framework 4.8.0](http://download.qt-project.org/official_releases/qt/4.8/4.8.0/qt-mac-opensource-4.8.0.dmg)
-
 You should install the latest version of CMake from here:
 
 - [CMake Download](http://www.cmake.org/cmake/resources/software.html)
