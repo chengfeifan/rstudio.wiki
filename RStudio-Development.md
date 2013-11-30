@@ -100,13 +100,7 @@ To debug the Java source once you've done the above:
 
 ### Desktop Development
 
-If you are working on new features that work across the desktop and server versions of RStudio then the workflow described above is ideal. If you are doing desktop development (either on Windows or for desktop-only functionality) then things work a bit differently. To build the GWT code for the desktop you use:
-
-```
-ant desktop
-```
-
-You also need to run the desktop application from within the build tree. To do this switch to the main CMake build directory (the one where rserver-dev is run from as described above) and run this command (it's distinct for each platform):
+To run the desktop application from within the build tree, switch to the main CMake build directory (the one where rserver-dev is run from as described above) and run this command (it's distinct for each platform):
 
 - Linux: `desktop/rstudio`
 - Mac OS X: `desktop/RStudio.app/Contents/MacOS/RStudio`
