@@ -112,7 +112,7 @@ Note that RStudio will attempt to launch the copy of `RSession.exe` that matches
 
 RStudio includes a suite of tests authored using the [Selenium](http://docs.seleniumhq.org/) test framework. These tests only cover a small portion of the product's functionality. You can run them as follows:
 
-1. From your build directory, run `rserver-test`. This will start a new test server. 
+1. From your build directory, run `rserver-test`. This will start a new test server on port 4011.
 2. From `rstudio/src/gwt`, run `ant test`. This will build the tests (if necessary) and execute them.
 
 At the end of the tests, a report will be generated indicating how many tests were run. If all goes well, the output should look something like this:
@@ -124,4 +124,4 @@ At the end of the tests, a report will be generated indicating how many tests we
      [java]
      [java] OK (9 tests)
 
-
+Because the test server is configured to skip the user authentication step, avoid leaving it running when you're not working on tests. We may soon configure the tests to start and stop the server as part of the testing script. 
