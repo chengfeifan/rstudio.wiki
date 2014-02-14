@@ -50,6 +50,13 @@ The `gwt` directory includes project files for both Eclipse and IntelliJ. If you
 1. Install the [Google Web Toolkit Eclipse Plugin](https://developers.google.com/eclipse/docs/getting_started)
 2. Go to **Preferences -> Google -> Web Toolkit** and add the appropriate version of GWT located at `rstudio/src/gwt/lib/gwt`.
 
+Once the plugin is installed, open the project:
+
+1. Click **File**, **New**, **Project**
+2. Select **Java Project From Existing Ant Buildfile**
+3. Browse to `rstudio/src/gwt` and select `build.xml`
+4. Select the first of the `javac` targets presented
+
 ## Development Workflow
 
 Linux or Mac OS X are strongly recommended for feature development since they support an incremental development model (described below) whereas on Windows you need to do a rebuild and/or relaunch for each iteration. 
