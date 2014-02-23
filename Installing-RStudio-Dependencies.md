@@ -93,7 +93,7 @@ framework (the last of the variants listed)
 
 ### Qt Framework
 
-RStudio is built against version 4.8.3 of the Qt Framework, which you can install from here: [Qt Framework 4.8.3](http://download.qt-project.org/official_releases/qt/4.8/4.8.3/qt-win-opensource-4.8.3-mingw.exe)
+RStudio is built against version 4.8.3 of the Qt Framework, which you can install from here: [Qt Framework 4.8.3](hhttp://download.qt-project.org/archive/qt/4.8/4.8.3/qt-win-opensource-4.8.3-mingw.exe)
 
 The Qt framework installer won't know where MinGW is installed. Point it at the installation of MinGW created in the previous step (usually C:\QtSDK\mingw). 
 
@@ -140,7 +140,7 @@ additional directories are available on the path:
 
 ```text
 C:\QtSDK\mingw\bin
-C:\Qt\\4.8.3\bin
+C:\Qt\4.8.3\bin
 ```
 
 Finally, you should also ensure that your R installation's bin directory is on the system path. For example:
