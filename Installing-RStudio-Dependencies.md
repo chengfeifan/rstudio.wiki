@@ -37,6 +37,8 @@ There is a separate script for systems with debian, yum, or zypper based package
 ./install-dependencies-debian
 ```
 
+Finally, note that RStudio does not currently compile on Linux with `gcc` version 4.8 or newer. Run `gcc --version` to see what version is current on your system. On most systems, you can install `gcc` 4.7 (e.g. on Debian-based systems `apt-get install gcc-4.7`) side-by-side with the newer compiler. 
+
 ## Additional Dependencies (Mac OS X)
 
 ### C/C++ Tools
