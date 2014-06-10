@@ -105,6 +105,10 @@ To debug the Java source once you've done the above:
 3. Scroll to the bottom of the source list--you'll find the entire Java source tree there 
 4. Open a Java file and set breakpoints as usual 
 
+#### A note on Java heap space
+
+It's possible when compiling the GWT sources that Java will run out of heap space. If this happens the `ant` build will fail while building the `javac` target with an `OutOfMemoryError`. To fix this, it's necessary to get `ant` to fork the `javac` process that builds the RStudio sources. Add `fork = "true"` to the `<javac ... >` directive that compiles `org/rstudio`. See [this StackOverflow answer](http://stackoverflow.com/a/4135492/347549) for details. 
+
 ### Desktop Development
 
 To run the desktop application from within the build tree, switch to the main CMake build directory (the one where rserver-dev is run from as described above) and run this command (it's distinct for each platform):
