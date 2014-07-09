@@ -153,3 +153,12 @@ Finally, you should also ensure that your R installation's bin directory is on t
 C:\Program Files\R\R-2.15.1\bin\i386
 ```
 
+### Miscellaneous
+
+- When setting up `Qt Creator` for the project, you may need to explicitly set the `gcc.exe` and `g++.exe` compilers (especially if you already have `Rtools` in your path!). Furthermore, `cmake` expects unix-style path separators (`/)` or escaped Windows-style path separators (`\\`). The following invocation should prepare RStudio for development with `Qt Creator` (assuming you followed the steps as above):
+
+    `cmake ../cpp -G"MinGW Makefiles" -DCMAKE_C_COMPILER=C:/QtSDK/mingw/bin/gcc.exe -DCMAKE_CXX_COMPILER=C:/QtSDK/mingw/bin/g++.exe`
+
+- Prefer installing R in the default location (ie, `C:\Program Files\R`) so that `cmake` can find it easily. Otherwise, you can try setting the `LIBR_HOME` variable to point to the R directory you wish to use.
+
+- On launching `rstudio.exe`, you may be met with a blank screen. If this happens, first launch `rstudio.exe` by CTRL-clicking on it, and then select a 32-bit flavor of R. After this, the invocation `desktop\rstudio.exe` should successfully launch RStudio.
