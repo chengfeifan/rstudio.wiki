@@ -79,33 +79,30 @@ You should switch to this directory and then execute:
 
 ### Qt SDK
 
-You should install the QtSDK from this URL:
+Currently, we build against Qt 5.4.0 -- you can download this from the Qt website at:
 
-[https://s3.amazonaws.com/rstudio-buildtools/QtSdk-online-win-x86-v1_2_1.exe](https://s3.amazonaws.com/rstudio-buildtools/QtSdk-online-win-x86-v1_2_1.exe)
+[http://download.qt-project.org/official_releases/qt/5.4/5.4.0/qt-opensource-windows-x86-mingw491_opengl-5.4.0.exe](http://download.qt-project.org/official_releases/qt/5.4/5.4.0/qt-opensource-windows-x86-mingw491_opengl-5.4.0.exe)
 
-Note that Mingw 4.4 and the MinGW version of Qt are not installed by default so you need to perform a custom installation. The user-interface for selecting the MinGW version of Qt looks like this:
+This installation comes with MinGW 4.9.1 pre-packaged, and so should be sufficient for installation. Ensure that you install in the default location:
 
-![qtmingw1](http://rstudioblog.files.wordpress.com/2013/05/qtmingw1.png)
+![Qt Installation Directory](http://i.imgur.com/v8qwJPN.png)
 
-The user interface for specifying the installation of the Mingw 4.4 compiler looks like this:
+On installation, you must ensure that the `MinGW 4.9.1` toolchain is installed as well:
 
-![qtmingw2](http://rstudioblog.files.wordpress.com/2013/05/qtmingw2.png)
+![MinGW 4.9.1 Tool Selection](http://i.imgur.com/EsDvUKX.png)
 
-- Under Development Tools, select the MinGW variant of the Qt
-framework (the last of the variants listed)
-- Under Miscellaneous, specify that Mingw4.4 be installed
+Finally, make sure the following directories are made available on your `PATH`:
 
-### Qt Framework
+    C:\Qt\Qt5.4.0\5.4\mingw491_32\bin
 
-RStudio is built against version 4.8.3 of the Qt Framework, which you can install from here: [Qt Framework 4.8.3](http://download.qt-project.org/archive/qt/4.8/4.8.3/qt-win-opensource-4.8.3-mingw.exe)
-
-The Qt framework installer won't know where MinGW is installed. Point it at the installation of MinGW created in the previous step (usually C:\QtSDK\mingw). 
+After this, you should be able to successfully open the `src/CMakeLists.txt` file within Qt Creator, and build RStudio on Windows.
 
 ### CMake
 
 You should install the latest version of CMake from here: [CMake Download](http://www.cmake.org/cmake/resources/software.html)
 
 **NOTE**: You should choose the "Add to system path" option during the installation.
+**NOTE**: On Windows, the build servers use [CMake 2.8.12.2](http://www.cmake.org/files/v2.8/cmake-2.8.12.2-win32-x86.exe); if you encounter problems when using the latest version of CMake when attempting to build RStudio, you should fall back to this version.
 
 ### Java Tools
 
