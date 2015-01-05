@@ -94,6 +94,7 @@ On installation, you must ensure that the `MinGW 4.9.1` toolchain is installed a
 Finally, make sure the following directories are made available on your `PATH`:
 
     C:\Qt\Qt5.4.0\5.4\mingw491_32\bin
+    C:\Qt\Qt5.4.0\Tools\mingw491_32\bin
 
 After this, you should be able to successfully open the `src/CMakeLists.txt` file within Qt Creator, and build RStudio on Windows.
 
