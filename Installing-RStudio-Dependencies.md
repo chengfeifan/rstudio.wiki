@@ -83,6 +83,8 @@ Currently, we build against Qt 5.4.0 -- you can download this from the Qt websit
 
 [http://download.qt-project.org/official_releases/qt/5.4/5.4.0/qt-opensource-windows-x86-mingw491_opengl-5.4.0.exe](http://download.qt-project.org/official_releases/qt/5.4/5.4.0/qt-opensource-windows-x86-mingw491_opengl-5.4.0.exe)
 
+RStudio does not currently build against Qt 5.4.1 or higher.
+
 This installation comes with MinGW 4.9.1 pre-packaged, and so should be sufficient for installation. Ensure that you install in the default location:
 
 ![Qt Installation Directory](http://i.imgur.com/v8qwJPN.png)
