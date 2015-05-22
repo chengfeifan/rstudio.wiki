@@ -79,11 +79,10 @@ You should switch to this directory and then execute:
 
 ### Qt SDK
 
-Currently, we build against Qt 5.4.0 -- you can download this from the Qt website at:
+Currently, we build against Qt 5.4.1 -- you can download this from the Qt website at:
 
-[http://download.qt-project.org/official_releases/qt/5.4/5.4.0/qt-opensource-windows-x86-mingw491_opengl-5.4.0.exe](http://download.qt-project.org/official_releases/qt/5.4/5.4.0/qt-opensource-windows-x86-mingw491_opengl-5.4.0.exe)
+http://download.qt.io/official_releases/qt/5.4/5.4.1/qt-opensource-windows-x86-mingw491_opengl-5.4.1.exe](http://download.qt.io/official_releases/qt/5.4/5.4.1/qt-opensource-windows-x86-mingw491_opengl-5.4.1.exe)
 
-RStudio does not currently build against Qt 5.4.1 or higher.
 
 This installation comes with MinGW 4.9.1 pre-packaged, and so should be sufficient for installation. Ensure that you install in the default location:
 
@@ -95,8 +94,8 @@ On installation, you must ensure that the `MinGW 4.9.1` toolchain is installed a
 
 Finally, make sure the following directories are made available on your `PATH`:
 
-    C:\Qt\Qt5.4.0\5.4\mingw491_32\bin
-    C:\Qt\Qt5.4.0\Tools\mingw491_32\bin
+    C:\Qt\Qt5.4.1\5.4\mingw491_32\bin
+    C:\Qt\Qt5.4.1\Tools\mingw491_32\bin
 
 After this, you should be able to successfully open the `src/CMakeLists.txt` file within Qt Creator, and build RStudio on Windows.
 
