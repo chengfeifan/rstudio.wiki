@@ -81,7 +81,7 @@ You should switch to this directory and then execute:
 
 Currently, we build against Qt 5.4.1 -- you can download this from the Qt website at:
 
-http://download.qt.io/official_releases/qt/5.4/5.4.1/qt-opensource-windows-x86-mingw491_opengl-5.4.1.exe](http://download.qt.io/official_releases/qt/5.4/5.4.1/qt-opensource-windows-x86-mingw491_opengl-5.4.1.exe)
+[http://download.qt.io/official_releases/qt/5.4/5.4.1/qt-opensource-windows-x86-mingw491_opengl-5.4.1.exe](http://download.qt.io/official_releases/qt/5.4/5.4.1/qt-opensource-windows-x86-mingw491_opengl-5.4.1.exe)
 
 
 This installation comes with MinGW 4.9.1 pre-packaged, and so should be sufficient for installation. Ensure that you install in the default location:
