@@ -86,10 +86,10 @@ The Qt Creator Build Settings for these changes look like this:
 To do incremental client development (tweak and reload the browser to see changes) you should run the following from the `rstudio/src/gwt` directory:
 
 ```text
-ant superdevmode
+ant devmode
 ```
 
-You can then make incremental changes to Java code and reload/recompile them in the browser using the **Ctrl+Shift+F5** keyboard shortcut in RStudio (use **Cmd** rather than **Ctrl** on the Mac).
+You can then make incremental changes to Java code and they'll be recompiled automatically whenever you reload the browser. 
 
 When running in SuperDevMode and using the Chrome browser, it's possible to set debug breakpoints and step through the GWT Java code rather than the generated JavaScript using source mapping. SuperDevMode emits source maps by default, but you need to turn on source map debugging in Chrome to pick them up. Do this (it's one-time setup):
 
