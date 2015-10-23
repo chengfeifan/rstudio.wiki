@@ -1,3 +1,7 @@
+## Using Vagrant
+
+This page is intended to help you configure your own machine for RStudio development. If you'd prefer an isolated development environment in a preconfigured virtual machine, you can use our Vagrant configuration script to create one (see [[RStudio Development]] for details). 
+
 ## Installing R
 
 On all platforms you need to install a version of R to target development against (RStudio is compatible with R version 2.11.1 or later). The following are links to the installers for current, older, and development versions of R for all supported platforms.
