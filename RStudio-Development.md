@@ -16,6 +16,16 @@ If you have push access then you can clone using:
 git clone git@github.com:rstudio/rstudio.git
 ```
 
+## Developing with Vagrant
+
+RStudio includes a Vagrant configuration that you can use, if building on a virtual machine is suitable for you. In this configuration you won't need to install prerequisites manually, as they'll all be installed automatically on the virtual machine during its provisioning step. Once you've cloned the source, run the command
+
+```text
+vagrant up
+```
+
+from within the `rstudio` directory. This method requires prior installation of the [Vagrant](http://www.vagrantup.com/) software as well as a virtual machine provider such as [VirtualBox](https://www.virtualbox.org/). 
+
 ## Prerequisites
 
 ### Dependencies
