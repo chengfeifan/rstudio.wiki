@@ -32,7 +32,12 @@ You'll find the RStudio sources mounted on `/rstudio`, and a folder `~/rstudio-b
 2. Build RStudio by running `make` in `~/rstudio-build`
 3. Start the server; run `rserver-dev` in '~/rstudio/build`
 
-By default, the server runs on port 8787, and this port is forwarded to your local machine. You can open RStudio server on your host by going to `http://localhost:8787/`.
+By default, the server runs on port 8787, and this port is forwarded to your local machine. You can therefore  open RStudio server on your host by going to `http://localhost:8787/`.
 
-You will be prompted to log in. Your username and password are both "vagrant". 
+You will be prompted to log in; your username and password are both "vagrant". 
 
+# Making Changes
+
+The virtual machine's copy of the RStudio is mounted on `/rstudio` and is synchronized with the host copy, so you can change code either inside the virtual machine or on your host machine. 
+
+If choose to edit files inside the virtual machine, you'll need to use a text-based editor (as the VM doesn't include a GUI). The virtual machine includes a pre-configured development environment using Vim, with the [YouCompleteMe](https://github.com/Valloric/YouCompleteMe) plugin providing [Clang](http://clang.llvm.org/)-based autocompletion for the C++ sources. 
