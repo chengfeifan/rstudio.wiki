@@ -24,7 +24,7 @@ RStudio includes a Vagrant configuration, which can automatically create a virtu
 vagrant up
 ```
 
-from within the `rstudio` directory. This method requires prior installation of the [Vagrant](http://www.vagrantup.com/) software as well as a virtual machine provider such as [VirtualBox](https://www.virtualbox.org/). 
+from within the `rstudio` directory to create the virtual. See [[Developing with Vagrant]] for more information.
 
 ## Prerequisites
 
