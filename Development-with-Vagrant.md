@@ -18,7 +18,7 @@ Inside the RStudio directory, run the command:
 
     vagrant up
 
-Wait a while while dependencies are compiled and installed on the virtual machine.
+Wait a while while dependencies are compiled and installed on the virtual machine. This will take at least 15 minutes and possibly several hours depending on your machine's specifications.
 
 # Building and Running
 
@@ -30,7 +30,7 @@ You'll find the RStudio sources mounted on `/rstudio`, and a folder `~/rstudio-b
 
 1. Build the UI (using Ant as described in [[RStudio Development]])
 2. Build RStudio by running `make` in `~/rstudio-build`
-3. Start the server; run `rserver-dev` in '~/rstudio/build`
+3. Start the server; run `rserver-dev` in `~/rstudio/build`
 
 By default, the server runs on port 8787, and this port is forwarded to your local machine. You can therefore  open RStudio server on your host by going to `http://localhost:8787/`.
 
