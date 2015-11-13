@@ -28,7 +28,7 @@ Once your virtual machine is up and running, you'll probably want to build RStud
 
 You'll find the RStudio sources mounted on `/rstudio`, and a folder `~/rstudio-build` configured CMake. To get an RStudio server running:
 
-1. Build the UI (using Ant as described in [[RStudio Development]])
+1. Build the UI by running `ant` or `ant draft` in `~/rstudio/src/gwt`. (note that `ant devmode` is not currently supported since it requires a GUI.)
 2. Build RStudio by running `make` in `~/rstudio-build`
 3. Start the server; run `rserver-dev` in `~/rstudio/build`
 
