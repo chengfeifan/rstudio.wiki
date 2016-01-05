@@ -79,6 +79,14 @@ You should switch to this directory and then execute:
 ./install-dependencies-osx
 ```
 
+If you're on OS X El Capitan (10.11) or newer, you'll also need to install the OpenSSL development headers, as these have been [removed in recent versions of OS X](https://lists.apple.com/archives/macnetworkprog/2015/Jun/msg00025.html). If you have [Homebrew](http://brew.sh/), you can install them like this:
+
+```text
+brew install openssl
+```
+
+or you can [compile OpenSSL yourself](https://apple.stackexchange.com/questions/221587/how-to-make-a-clean-install-of-openssl-on-el-capitan). 
+
 ## Additional Dependencies (Windows)
 
 ### Qt SDK
